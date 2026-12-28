@@ -1,34 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Home Page -->
   <url>
-    <loc>https://yourdomain.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://kalimuthu2217-crypto.github.io/black-/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-  </url>
-
-  <!-- About Page -->
-  <url>
-    <loc>https://yourdomain.com/about.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Projects / Portfolio Page -->
-  <url>
-    <loc>https://yourdomain.com/projects.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Contact Page -->
-  <url>
-    <loc>https://yourdomain.com/contact.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
   </url>
 </urlset>
