@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://kalimuthu2217-crypto.github.io/black-/sitemap.xml
